@@ -1,2 +1,2 @@
-# Suvam-Main-Portfolio
-Futuristic portfolio website built with HTML, CSS, and JavaScript featuring modern UI/UX, responsive design, smooth animations, glowing effects, and interactive frontend experiences.
+# Portfolio-suvam
+Hello, I'm Suvam Dutta. This portfolio highlights my journey as a BCA student and my expertise in web development and programming. Check out my work!
